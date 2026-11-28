@@ -9,7 +9,7 @@ Solution: Using Structure
 
 #include <stdio.h>
 
-struct Student
+struct Student 
 {
     int roll_no;
     char name[50];
