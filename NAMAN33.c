@@ -1,4 +1,4 @@
-Program (33): Write a program using a structure 
+Program(33): Write a program using a structure 
               to store the details of a student, 
               including roll number, name, and marks
              in three subjects. Accept the input from the user, 
